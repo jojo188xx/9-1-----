@@ -13,6 +13,6 @@ int main(void)
     DMA_StartReceive();
 	printf("init sucess\n");
     while (1) {
-
+Delay_ms(1);
 		}
 }
